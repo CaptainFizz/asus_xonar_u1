@@ -1,4 +1,4 @@
-# ASUS Xonar U1 Driver for WIn11
+# ASUS Xonar U1 Driver for Win11
 Modified driver to work with Windows 10/11 for the ASUS Xonar U1
 
 An afternoon with Claude and managed to get the original drivers working as expected, just by changing what the DLL searches for in the hardware.
