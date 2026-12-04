@@ -8,7 +8,7 @@ Instructions:
 https://www.asus.com/supportonly/xonar%20u1/helpdesk_download/
 (I can make a copy here in case of future driver removal)
 
-2 - Install the file with Windows 8 compatibility mode
+2 - Install the driver (setup.exe) with Windows 8 compatibility mode
 
 3 - In Task Manager, End task on HsMgr64.exe and HsMgr.exe
 
