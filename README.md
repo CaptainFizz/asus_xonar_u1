@@ -4,8 +4,10 @@ Modified driver to work with Windows 10/11 for the ASUS Xonar U1
 An afternoon with Claude and managed to get the original drivers working as expected, just by changing what the DLL searches for in the hardware.
 
 Instructions:
+
 1 - Download the original Windows 8 (64Bit) driver from here:
 https://www.asus.com/supportonly/xonar%20u1/helpdesk_download/
+
 (I can make a copy here in case of future driver removal)
 
 2 - Install the driver (setup.exe) with Windows 8 compatibility mode
